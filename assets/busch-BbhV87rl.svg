@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-24.5 -30.5 53.3 40.1" width="213" height="161"><style>.flow{stroke-dasharray:3 30;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-66}}
+.fall{stroke-dasharray:14 10;animation:fall .7s linear infinite}
+@keyframes fall{to{stroke-dashoffset:-24}}
+.wave{stroke-dasharray:30 40;animation:flow 4s linear infinite}
+/* Pflanzen wiegen sich */
+.sw,.swS,.swF,.bob{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
+.swS{animation-name:swayS;animation-duration:3.4s}
+.swF{animation-name:swayF;animation-duration:2.2s}
+.bob{animation-name:bobF;animation-duration:2.6s}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes swayS{from{transform:rotate(-3deg) scaleY(.98)}to{transform:rotate(3deg)}}
+@keyframes swayF{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes bobF{0%{transform:rotate(-7deg)}50%{transform:rotate(4deg) translateY(-1px)}100%{transform:rotate(7deg)}}
+/* Tiere */
+.snail{animation:walkX 46s ease-in-out infinite alternate;--w:150px}
+.hedgehog{animation:walkX 30s ease-in-out infinite alternate;--w:110px}
+.crab{animation:crabX 9s ease-in-out infinite alternate}
+@keyframes walkX{to{transform:translateX(var(--w))}}
+@keyframes crabX{0%{transform:translateX(0)}30%{transform:translateX(40px)}60%{transform:translateX(15px)}100%{transform:translateX(60px)}}
+.bunny{animation:bunny 6s ease-in-out infinite alternate}
+@keyframes bunny{0%{transform:translate(0,0)}8%{transform:translate(10px,-16px)}16%{transform:translate(20px,0)}40%{transform:translate(20px,0)}48%{transform:translate(30px,-16px)}56%{transform:translate(40px,0)}64%{transform:translate(50px,-16px)}72%{transform:translate(60px,0)}100%{transform:translate(60px,0)}}
+.fly{animation:fly 7s ease-in-out infinite alternate}
+.fly2{animation:fly 9s ease-in-out infinite alternate-reverse}
+@keyframes fly{0%{transform:translate(0,0)}50%{transform:translate(40px,-18px)}100%{transform:translate(80px,6px)}}
+.bee{animation:bee 5s ease-in-out infinite}
+@keyframes bee{0%,100%{transform:translate(0,0)}25%{transform:translate(30px,-12px)}50%{transform:translate(55px,4px)}75%{transform:translate(24px,10px)}}
+.wing{transform-box:fill-box;transform-origin:left center;animation:flap .3s ease-in-out infinite alternate}
+.wingR{transform-origin:right center}
+@keyframes flap{to{transform:scaleX(.35)}}
+.duck{animation:duck 12s ease-in-out infinite alternate}
+@keyframes duck{0%{transform:translate(0,0)}50%{transform:translate(45px,2px)}100%{transform:translate(90px,0)}}
+.fish{animation:fish 6s ease-in-out infinite;opacity:0}
+@keyframes fish{0%,62%{transform:translate(0,0) rotate(-40deg);opacity:0}64%{opacity:1}75%{transform:translate(22px,-34px) rotate(10deg)}86%{transform:translate(44px,0) rotate(60deg);opacity:1}88%,100%{opacity:0;transform:translate(44px,4px) rotate(60deg)}}
+.leaf{animation:leaf 7s linear infinite}
+@keyframes leaf{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:1}50%{transform:translate(18px,60px) rotate(160deg)}90%{opacity:1}100%{transform:translate(-6px,120px) rotate(320deg);opacity:0}}
+.gull{animation:gull 16s linear infinite}
+@keyframes gull{from{transform:translate(0,0)}to{transform:translate(-420px,-20px)}}
+
+.ripple{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+@keyframes ripple{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1);opacity:0}}
+.bub{animation:bub 2.6s ease-in infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-14px);opacity:0}}
+.glint{transform-box:fill-box;transform-origin:center;animation:glint 2.4s ease-in-out infinite}
+@keyframes glint{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+.firefly{animation:firefly 5s ease-in-out infinite alternate}
+.firefly.f2{animation-duration:6.5s;animation-delay:-2s}.firefly.f3{animation-duration:4.4s;animation-delay:-1s}.firefly.f4{animation-duration:7s;animation-delay:-3s}
+@keyframes firefly{0%{transform:translate(0,0);opacity:.3}30%{opacity:1}50%{transform:translate(10px,-12px)}80%{opacity:.5}100%{transform:translate(-8px,-4px);opacity:1}}
+.flow2{stroke-dasharray:2 40;animation:flow 3.4s linear infinite}
+.flow3{stroke-dasharray:2 52;animation:flow 4.4s linear infinite;animation-delay:-1s}
+.rapid{animation:rapid 1.6s ease-in-out infinite}
+@keyframes rapid{0%,100%{opacity:.25;transform:translateX(0)}50%{opacity:1;transform:translateX(5px)}}
+.foamP{transform-box:fill-box;transform-origin:center;animation:foamP 2s ease-in-out infinite}
+@keyframes foamP{50%{transform:scale(1.18);opacity:.85}}
+.lily{transform-box:fill-box;transform-origin:center;animation:lily 4s ease-in-out infinite alternate}
+@keyframes lily{from{transform:rotate(-4deg)}to{transform:rotate(4deg) translateY(1px)}}
+.drift{animation:drift2 8s linear infinite}
+@keyframes drift2{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translate(80px,4px) rotate(50deg);opacity:0}}
+.throat{transform-box:fill-box;transform-origin:center;animation:throat 1.4s ease-in-out infinite}
+@keyframes throat{50%{transform:scale(1.3)}}
+.frog{animation:frog 7s ease-in-out infinite}
+@keyframes frog{0%,86%,100%{transform:translateY(0)}90%{transform:translateY(-10px)}94%{transform:translateY(0)}}
+.hover{animation:hover 5s ease-in-out infinite alternate}
+@keyframes hover{0%{transform:translate(0,0)}30%{transform:translate(18px,-6px)}60%{transform:translate(8px,4px)}100%{transform:translate(30px,-2px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><g class="swS"><ellipse cx="8.8" cy="1" rx="16" ry="3.5" fill="rgba(25,35,25,.2)"/><circle cx="-10" cy="-8" r="9" fill="#43693e"/><circle cx="9" cy="-8" r="10" fill="#43693e"/><circle cx="0" cy="-15" r="11" fill="#567f4b"/><circle cx="-5" cy="-18" r="6" fill="#6f985c"/></g></svg>

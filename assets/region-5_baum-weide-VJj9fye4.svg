@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-36 -92 86 96" width="344" height="384"><style>.flow{stroke-dasharray:3 30;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-66}}
+.fall{stroke-dasharray:14 10;animation:fall .7s linear infinite}
+@keyframes fall{to{stroke-dashoffset:-24}}
+.wave{stroke-dasharray:30 40;animation:flow 4s linear infinite}
+/* Pflanzen wiegen sich */
+.sw,.swS,.swF,.bob{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}
+.swS{animation-name:swayS;animation-duration:3.4s}
+.swF{animation-name:swayF;animation-duration:2.2s}
+.bob{animation-name:bobF;animation-duration:2.6s}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes swayS{from{transform:rotate(-3deg) scaleY(.98)}to{transform:rotate(3deg)}}
+@keyframes swayF{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes bobF{0%{transform:rotate(-7deg)}50%{transform:rotate(4deg) translateY(-1px)}100%{transform:rotate(7deg)}}
+/* Tiere */
+.snail{animation:walkX 46s ease-in-out infinite alternate;--w:150px}
+.hedgehog{animation:walkX 30s ease-in-out infinite alternate;--w:110px}
+.crab{animation:crabX 9s ease-in-out infinite alternate}
+@keyframes walkX{to{transform:translateX(var(--w))}}
+@keyframes crabX{0%{transform:translateX(0)}30%{transform:translateX(40px)}60%{transform:translateX(15px)}100%{transform:translateX(60px)}}
+.bunny{animation:bunny 6s ease-in-out infinite alternate}
+@keyframes bunny{0%{transform:translate(0,0)}8%{transform:translate(10px,-16px)}16%{transform:translate(20px,0)}40%{transform:translate(20px,0)}48%{transform:translate(30px,-16px)}56%{transform:translate(40px,0)}64%{transform:translate(50px,-16px)}72%{transform:translate(60px,0)}100%{transform:translate(60px,0)}}
+.fly{animation:fly 7s ease-in-out infinite alternate}
+.fly2{animation:fly 9s ease-in-out infinite alternate-reverse}
+@keyframes fly{0%{transform:translate(0,0)}50%{transform:translate(40px,-18px)}100%{transform:translate(80px,6px)}}
+.bee{animation:bee 5s ease-in-out infinite}
+@keyframes bee{0%,100%{transform:translate(0,0)}25%{transform:translate(30px,-12px)}50%{transform:translate(55px,4px)}75%{transform:translate(24px,10px)}}
+.wing{transform-box:fill-box;transform-origin:left center;animation:flap .3s ease-in-out infinite alternate}
+.wingR{transform-origin:right center}
+@keyframes flap{to{transform:scaleX(.35)}}
+.duck{animation:duck 12s ease-in-out infinite alternate}
+@keyframes duck{0%{transform:translate(0,0)}50%{transform:translate(45px,2px)}100%{transform:translate(90px,0)}}
+.fish{animation:fish 6s ease-in-out infinite;opacity:0}
+@keyframes fish{0%,62%{transform:translate(0,0) rotate(-40deg);opacity:0}64%{opacity:1}75%{transform:translate(22px,-34px) rotate(10deg)}86%{transform:translate(44px,0) rotate(60deg);opacity:1}88%,100%{opacity:0;transform:translate(44px,4px) rotate(60deg)}}
+.leaf{animation:leaf 7s linear infinite}
+@keyframes leaf{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:1}50%{transform:translate(18px,60px) rotate(160deg)}90%{opacity:1}100%{transform:translate(-6px,120px) rotate(320deg);opacity:0}}
+.gull{animation:gull 16s linear infinite}
+@keyframes gull{from{transform:translate(0,0)}to{transform:translate(-420px,-20px)}}
+
+.ripple{transform-box:fill-box;transform-origin:center;animation:ripple 3s ease-out infinite}
+@keyframes ripple{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1);opacity:0}}
+.bub{animation:bub 2.6s ease-in infinite}
+@keyframes bub{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-14px);opacity:0}}
+.glint{transform-box:fill-box;transform-origin:center;animation:glint 2.4s ease-in-out infinite}
+@keyframes glint{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1)}}
+.firefly{animation:firefly 5s ease-in-out infinite alternate}
+.firefly.f2{animation-duration:6.5s;animation-delay:-2s}.firefly.f3{animation-duration:4.4s;animation-delay:-1s}.firefly.f4{animation-duration:7s;animation-delay:-3s}
+@keyframes firefly{0%{transform:translate(0,0);opacity:.3}30%{opacity:1}50%{transform:translate(10px,-12px)}80%{opacity:.5}100%{transform:translate(-8px,-4px);opacity:1}}
+.flow2{stroke-dasharray:2 40;animation:flow 3.4s linear infinite}
+.flow3{stroke-dasharray:2 52;animation:flow 4.4s linear infinite;animation-delay:-1s}
+.rapid{animation:rapid 1.6s ease-in-out infinite}
+@keyframes rapid{0%,100%{opacity:.25;transform:translateX(0)}50%{opacity:1;transform:translateX(5px)}}
+.foamP{transform-box:fill-box;transform-origin:center;animation:foamP 2s ease-in-out infinite}
+@keyframes foamP{50%{transform:scale(1.18);opacity:.85}}
+.lily{transform-box:fill-box;transform-origin:center;animation:lily 4s ease-in-out infinite alternate}
+@keyframes lily{from{transform:rotate(-4deg)}to{transform:rotate(4deg) translateY(1px)}}
+.drift{animation:drift2 8s linear infinite}
+@keyframes drift2{0%{transform:translate(0,0) rotate(0);opacity:0}10%{opacity:1}85%{opacity:1}100%{transform:translate(80px,4px) rotate(50deg);opacity:0}}
+.throat{transform-box:fill-box;transform-origin:center;animation:throat 1.4s ease-in-out infinite}
+@keyframes throat{50%{transform:scale(1.3)}}
+.frog{animation:frog 7s ease-in-out infinite}
+@keyframes frog{0%,86%,100%{transform:translateY(0)}90%{transform:translateY(-10px)}94%{transform:translateY(0)}}
+.hover{animation:hover 5s ease-in-out infinite alternate}
+@keyframes hover{0%{transform:translate(0,0)}30%{transform:translate(18px,-6px)}60%{transform:translate(8px,4px)}100%{transform:translate(30px,-2px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><g class="sw"><ellipse cx="16.5" cy="1" rx="30" ry="6.6" fill="#121c0f" opacity="0.2"/><rect x="-3" y="-46" width="6" height="46" fill="#4f3a2a"/><rect x="-3" y="-46" width="2.4" height="46" fill="#84756a"/><path d="M-27 -59.2 Q-32.1 -44.4 -30.8 -20.1 Q-24.2 -44.4 -27 -59.2Z M-22 -60.5 Q-26.9 -46.1 -25.1 -22.6 Q-19 -46.1 -22 -60.5Z M-17 -61.8 Q-21.7 -45.5 -19.4 -19.1 Q-13.8 -45.5 -17 -61.8Z M-12 -63 Q-16.5 -45 -13.7 -15.6 Q-8.5 -45 -12 -63Z M-7 -64.2 Q-11.3 -46.7 -8 -18.1 Q-3.3 -46.7 -7 -64.2Z M-2 -65.5 Q-6 -46.2 -2.3 -14.6 Q1.9 -46.2 -2 -65.5Z M3 -65.2 Q-0.8 -45.4 3.4 -12.9 Q7.1 -45.4 3 -65.2Z M8 -64 Q4.4 -46.7 9.1 -18.4 Q12.3 -46.7 8 -64Z M13 -62.8 Q9.6 -45.7 14.8 -17.9 Q17.5 -45.7 13 -62.8Z M18 -61.5 Q14.8 -44.7 20.5 -17.4 Q22.7 -44.7 18 -61.5Z M23 -60.2 Q20 -46.1 26.2 -22.9 Q27.9 -46.1 23 -60.2Z" fill="#5c7444"/><ellipse cx="0" cy="-66" rx="25" ry="20" fill="#5c7444"/><path d="M-24 -65.2 Q-28.4 -50.5 -26.9 -26.4 Q-21.3 -50.5 -24 -65.2Z M-18 -66.4 Q-22.2 -51.9 -20.2 -28.3 Q-15.1 -51.9 -18 -66.4Z M-12 -67.6 Q-16 -50.3 -13.4 -22.2 Q-8.9 -50.3 -12 -67.6Z M-6 -68.8 Q-9.7 -51.8 -6.7 -24.1 Q-2.7 -51.8 -6 -68.8Z M0 -70 Q-3.5 -50.2 0 -18 Q3.5 -50.2 0 -70Z M6 -68.8 Q2.7 -51.8 6.7 -24.1 Q9.7 -51.8 6 -68.8Z M12 -67.6 Q8.9 -50.3 13.4 -22.2 Q16 -50.3 12 -67.6Z M18 -66.4 Q15.1 -51.9 20.2 -28.3 Q22.2 -51.9 18 -66.4Z M24 -65.2 Q21.3 -50.5 26.9 -26.4 Q28.4 -50.5 24 -65.2Z" fill="#749256"/><ellipse cx="-5" cy="-72" rx="17" ry="13" fill="#7A9A5A"/><path d="M-22 -74 Q-25.9 -58.3 -24.6 -32.6 Q-19.7 -58.3 -22 -74Z M-16 -74 Q-19.7 -57.6 -17.9 -30.8 Q-13.5 -57.6 -16 -74Z M-10 -74 Q-13.4 -56.9 -11.2 -29 Q-7.3 -56.9 -10 -74Z M-4 -74 Q-7.2 -56.2 -4.5 -27.2 Q-1.1 -56.2 -4 -74Z" fill="#9bb383"/><ellipse cx="-11" cy="-77" rx="7" ry="5" fill="#a2b88c"/></g></svg>
